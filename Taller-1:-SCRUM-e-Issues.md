@@ -139,7 +139,7 @@ aplicación visible para el usuario:
 * gestion de materias 
 * notificaciones  
 
-**Backend (API central)**
+ ## Backend (API central)
 
 **El cerebro:**
 
@@ -148,7 +148,7 @@ aplicación visible para el usuario:
 * Procesamiento  de eventos 
 * Integració con servicios  externos 
 
-**Bases de datos**
+ ## Bases de datos
 
 **Datos academicos**
 
@@ -158,7 +158,7 @@ aplicación visible para el usuario:
 * Usuarios
 * Reseñas (post-MVP)
 
-**Servicos externos**
+## Servicos externos
 
 **(simulados inicialmente)**
 
@@ -166,7 +166,7 @@ aplicación visible para el usuario:
 * Calendarios externos 
 * Plataformas académicas
 
-**NIvel organizacional del producto**
+ ## Nivel organizacional del producto
 
 university-centralized-app/
 │
@@ -180,7 +180,7 @@ university-centralized-app/
 ├── infrastructure/
 └── research/
 
-**Cliente( Frontend Completo)**
+## Cliente( Frontend Completo)
 
 app-client/
 │
@@ -200,7 +200,7 @@ app-client/
 * Visualización Progreso
 
 
-**Backend completo**
+## Backend completo
 
 api-server/
 │
@@ -222,19 +222,14 @@ api-server/
 * Simulación de correos 
 * Datos académicos externos
 
-**Base de dato completa**
+## Base de dato completa
 
 database/
 │
-
 ├── schemas/
-
 ├── migrations/
-
 ├── seeds/
-
 ├── backups/
-
 └── diagrams/
 
 
