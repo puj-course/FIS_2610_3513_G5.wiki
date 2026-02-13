@@ -200,6 +200,30 @@ app-client/
 * Visualización Progreso
 
 
+**Backend completo**
+
+api-server/
+│
+├── auth/
+├── academic-management/
+├── calendar-service/
+├── notification-service/
+├── review-service/
+├── integration-layer/
+└── api-gateway/
+
+**Especialmente importante **
+
+* Académica managment
+* Materias
+* Notas
+* Seguimiento académico
+* Integration láser
+* Simulación de correos 
+* Datos académicos externos
+* 
+
+
 
 
 
