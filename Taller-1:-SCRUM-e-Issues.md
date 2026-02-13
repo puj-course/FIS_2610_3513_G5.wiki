@@ -1,0 +1,1 @@
+En este apartado se presentaran las evidencias de los issues realizados con los procesos de cada uno. 
