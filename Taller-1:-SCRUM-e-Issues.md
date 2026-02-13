@@ -59,5 +59,69 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 * Se seleccionan historias priorizadas del Product Backlog
 * Se define el sprint goal
 * El Sprint Planner descompone las historias priorizadas en tareas
-### Daily Scrum ###
+**Daily Scrum**
+* Duración máxima: 20 minutos
+* Cada miembro responde:
+  * ¿Qué hice ayer?
+  * ¿Qué haré hoy?
+  * ¿Tengo algún impedimento?
+* Objetivo: Detectar bloqueos para ser resueltos rápidamente
+**Sprint Review**
+* Se realiza al final del sprint (domingo)
+* Se presenta el incremento desarrollado
+* El Product Owner valida funcionalidades
+* Objetivo: Obtener retroalimentación
 
+**Sprint Retrospective**
+* Se realiza después del Sprint Review
+* Se analiza:
+  * Qué salió bien
+  * Qué se puede mejorar
+  * Acciones para el siguiente sprint
+
+### Roles y responsabilidades ###
+
+**SCRUM Master – Sarah Barrero**
+* Asegura que el SCRUM se cumpla correctamente
+* Elimina impedimentos
+* Facilita reuniones
+
+**Product Owner – Valeria Gómez**
+* Define y prioriza el Product Backlog
+* Acepta o rechaza incrementos
+
+**Sprint Planner – Manuel Movilla**
+* Descompone las historias de usuario (HU) en tareas
+* Define criterios de aceptación
+* Organiza el Sprint Backlog
+* Asegura coherencia entre el backlog y las issues
+
+**Configuration Manager – Matías Mendoza**
+* Administra el repositorio
+* Controla versiones y ramas
+* Supervisa la integración del código
+
+**Developer – Federico Mejía**
+* Implementa funcionalidades
+* Diseña arquitectura y pantallas
+* Cumple tareas asignadas
+
+**Quality Assurer – Valeria Gómez**
+* Verifica criterios de aceptación
+* Valida la calidad del incremento
+* Reporta defectos
+
+### Definition of Done (DoD) ###
+
+Una historia de usuario se considera terminada cuando:
+* Cumple todos los criterios de aceptación
+* Está documentada
+* Fue revisada por la QA
+* Está integrada en la rama `main`
+* No presenta errores críticos
+
+### Reglas de trabajo ###
+* No se agregan historias de usuario ni tareas durante un sprint
+* Todo trabajo debe estar reflejado en un issue
+* No se cierra un issue si no cumple criterios de aceptación
+* Las decisiones se registran en el repositorio
