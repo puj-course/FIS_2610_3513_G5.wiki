@@ -170,6 +170,8 @@ aplicación visible para el usuario:
 
 university-centralized-app/
 │
+
+
 ├── app-client/
 
 
@@ -200,6 +202,8 @@ university-centralized-app/
 
 app-client/
 │
+
+
 ├── dashboard/
 
 
@@ -272,6 +276,8 @@ api-server/
 
 database/
 │
+
+
 ├── schemas/
 
 
@@ -298,6 +304,8 @@ database/
 
 integrations/
 │
+
+
 ├── email-simulation/
 
 
@@ -316,6 +324,8 @@ integrations/
 
 analytics/
 │
+
+
 ├── academic-progress/
 
 
@@ -331,6 +341,8 @@ analytics/
 
 docs/
 │
+
+
 ├── requisitos/
 
 
@@ -355,6 +367,8 @@ docs/
 
 design/
 │
+
+
 ├── wireframes/
 
 
@@ -371,6 +385,8 @@ design/
 
 infrastructure/
 │
+
+
 ├── docker/
 
 
@@ -388,6 +404,8 @@ infrastructure/
 / análisis
 research/
 │
+
+
 ├── benchmarks/
 
 
