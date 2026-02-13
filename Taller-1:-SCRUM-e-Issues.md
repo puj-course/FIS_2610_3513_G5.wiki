@@ -420,12 +420,12 @@ research/
 <img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/b3d6af04-aacd-4d17-85bb-97c9a996416a" />
 
 
-## **Mockup inicial de StudyHub**
-
 Vista del dashboard principal de la plataforma. La interfaz unifica en una sola pantalla el perfil del estudiante, la gestión de materias con su progreso, notificaciones académicas, horario semanal y calendario general, permitiendo al usuario centralizar todas sus herramientas universitarias en un solo lugar.
 
+## **Herramientas usadas en el diseño del mockup**
 
 
+Para la construcción del mockup inicial de StudyHub se utilizaron dos herramientas principales. Figma fue empleada como herramienta de diseño colaborativo para la conceptualización visual de la interfaz, permitiendo al equipo iterar rápidamente sobre la disposición de los componentes (perfil, materias, horario, calendario y notificaciones), definir la paleta de colores (blanco y azul) y establecer la estructura general del dashboard. Posteriormente, se utilizó HTML y CSS para trasladar el diseño a un formato visual navegable, replicando fielmente la maqueta de Figma y sirviendo como referencia visual para futuras etapas de desarrollo.
 
 
 
