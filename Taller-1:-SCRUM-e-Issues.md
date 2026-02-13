@@ -132,9 +132,9 @@ Una historia de usuario se considera terminada cuando:
 
 **cliente (frontend)**
 aplicación visible para el usuario:
-*web app o móvil
-*dashboard académico
-*calendario unificado 
-*gestion de materias 
-*notificacciones  
+* web app o móvil
+* dashboard académico
+* calendario unificado 
+* gestion de materias 
+* notificaciones  
 
