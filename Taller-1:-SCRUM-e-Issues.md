@@ -424,12 +424,10 @@ Vista del dashboard principal de la plataforma. La interfaz unifica en una sola 
 
 ## **Herramientas usadas en el diseño del mockup**
 
-<div style="text-align: justify; text-justify: inter-word;"> 
-
+<div align="justify">
 Para la construcción del mockup inicial de StudyHub se utilizaron dos herramientas principales. Figma fue empleada como herramienta de diseño colaborativo para la conceptualización visual de la interfaz, permitiendo al equipo iterar rápidamente sobre la disposición de los componentes (perfil, materias, horario, calendario y notificaciones), definir la paleta de colores (blanco y azul) y establecer la estructura general del dashboard. Posteriormente, se utilizó HTML y CSS para trasladar el diseño a un formato visual navegable, replicando fielmente la maqueta de Figma y sirviendo como referencia visual para futuras etapas de desarrollo.
 
-<div style="text-align: justify; text-justify: inter-word;"> 
-
+</div>
 
  
 
