@@ -212,7 +212,7 @@ api-server/
 ├── integration-layer/
 └── api-gateway/
 
-**Especialmente importante **
+**Especialmente importante**
 
 * Académica managment
 * Materias
@@ -221,7 +221,7 @@ api-server/
 * Integration láser
 * Simulación de correos 
 * Datos académicos externos
-* 
+
 
 
 
