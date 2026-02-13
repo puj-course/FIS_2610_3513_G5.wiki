@@ -226,17 +226,14 @@ api-server/
 
 database/
 │
-├── schemas/
 
+├── schemas/
 
 ├── migrations/
 
-
 ├── seeds/
 
-
 ├── backups/
-
 
 └── diagrams/
 
