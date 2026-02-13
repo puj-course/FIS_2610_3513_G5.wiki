@@ -127,3 +127,5 @@ Una historia de usuario se considera terminada cuando:
 * Todo trabajo debe estar reflejado en un issue
 * No se cierra un issue si no cumple criterios de aceptación
 * Las decisiones se registran en el repositorio
+
+##
