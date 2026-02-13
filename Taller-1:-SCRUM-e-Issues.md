@@ -131,6 +131,7 @@ Una historia de usuario se considera terminada cuando:
 ## Arquitectura global del sistema
 
 **cliente (frontend)**
+
 aplicación visible para el usuario:
 * web app o móvil
 * dashboard académico
@@ -138,3 +139,16 @@ aplicación visible para el usuario:
 * gestion de materias 
 * notificaciones  
 
+**Backend (API central)**
+
+**El cerebro:**
+
+* Gestión de usuarios 
+* Lógica académica 
+* Procesamiento  de eventos 
+* Integració con servicios  externos 
+
+
+
+
+M
