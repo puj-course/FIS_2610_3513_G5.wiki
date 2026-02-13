@@ -222,6 +222,27 @@ api-server/
 * Simulación de correos 
 * Datos académicos externos
 
+**Base de dato completa**
+
+database/
+│
+├── schemas/
+
+
+├── migrations/
+
+
+├── seeds/
+
+
+├── backups/
+
+
+└── diagrams/
+
+
+
+
 
 
 
