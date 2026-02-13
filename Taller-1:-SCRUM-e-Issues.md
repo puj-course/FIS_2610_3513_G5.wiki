@@ -240,7 +240,7 @@ database/
 * Reseña
 * Integración externa
 
-##Integraciones##
+## Integraciones
 
 integrations/
 │
@@ -250,7 +250,7 @@ integrations/
 └── api-connectors/
 *Importante porque no podemos integrar sistemas, solo simularlos.
 
-##Analitica futura##
+## Analítica futura
 
 analytics/
 │
@@ -260,7 +260,7 @@ analytics/
 
 *post MVP alineado con la evolución
 
-##Documentacion##
+## Documentacion
 
 docs/
 │
@@ -272,7 +272,7 @@ docs/
 ├── sprint-reports/
 └── manual-usuario/
 
-##Diseño##
+## Diseño
 
 design/
 │
@@ -281,7 +281,7 @@ design/
 ├── user-flows/
 └── design-system/
 
-##Infraestructura futura##
+## Infraestructura futura
 
 infrastructure/
 │
@@ -290,7 +290,7 @@ infrastructure/
 ├── deployment/
 └── monitoring/
 
-##Investigacion##
+## Investigación
 
 / análisis
 research/
