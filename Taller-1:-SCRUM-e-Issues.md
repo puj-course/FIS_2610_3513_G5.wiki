@@ -4,7 +4,7 @@ En este apartado se presentaran las evidencias de los issues realizados con los 
 
 Se establecieron los casos de uso o las historias de usuario a tener en cuenta que son: 
 
-**Añadir materias**
+**Añadir asignaturas**
 * Como estudiante quiero registrar mis materias manualmente para visualizar mi semestre organizado.
 * **Prioridad:** Alta.
 
@@ -22,17 +22,27 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 
 ## Documentación funcional del MVP 
 
-**Poder añadir las materias para tener una visualización del semestre**
+**Añadir asignaturas**
 * En esta funcionalidad el estudiante debe ingresar las materias que inscribió en el semestre
 * El estudiante debe ingresar las asignaturas de manera manual, el programa debe verificar que no existan duplicados de las materias. 
 * Las asignaturas que se ingresen se guardan en una base de datos por ID.
-> Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID. Por lo tanto el usuario debe ingresar: El nombre de la asignatura, el ID de la asignatura, los créditos y el horario.
+> Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID. Por lo tanto el usuario debe ingresar: El nombre de la asignatura, el ID de la asignatura, los créditos, el lugar de la clase y el horario.
 
 **Calendario general**
 * Tener un calendario en donde se puedan visualizar todas las actividades o tareas pendientes del estudiante, de todas las asignaturas.
 * El estudiante ingresa las actividades pendientes que necesitan un recordatorio, en donde se deben etiquetar por prioridad para que la función de notificaciones actúe acorde. 
 * Por materia el usuario puede asignar colores para que se pueda visualizar mejor de qué asignatura es cada evento. 
 * El usuario puede filtrar las actividades que tiene pendiente por materia. 
+
+**Notificaciones**
+* Las notificaciones se pueden personalizar para cuándo el usuario desee recibirlas, sin embargo se va a sugerir por *default* dependiendo de la prioridad. 
+* En el apartado de notificaciones el usuario no debe ingresar datos, solo debe personalizar, puesto que este apartado obtendrá la información tanto del calendario como del horario de clase para su funcionalidad.
+> El usuario puede escoger la opción de notificación para su horario, es decir que el programa le avisará cuándo tiene clase y en dónde. 
+
+**Horario Semanal**
+* En el programa el usuario podrá observar las clases que tiene semanalmente de todas las asignaturas con el las horas y el lugar. 
+* Cuando el estudiante ingrese en el apartado de *Añadir asignatura*, se actualizará el calendario con la clase y el lugar. 
+> El sistema debe verificar que no existan cruces al momento de ingresar las horas de clase, en dado caso, el sistema emitirá una alerta al usuario. 
 
 
 
