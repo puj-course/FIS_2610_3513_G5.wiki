@@ -128,7 +128,8 @@ Una historia de usuario se considera terminada cuando:
 * No se cierra un issue si no cumple criterios de aceptación
 * Las decisiones se registran en el repositorio
 
-## Arquitectura global del sistema
+## Configuración del repositorio & estructura del proyecto
+* Arquitectura global del sistema
 
 **cliente (frontend)**
 
@@ -139,7 +140,7 @@ aplicación visible para el usuario:
 * gestion de materias 
 * notificaciones  
 
- ## Backend (API central)
+* Backend (API central)
 
 **El cerebro:**
 
@@ -148,7 +149,7 @@ aplicación visible para el usuario:
 * Procesamiento  de eventos 
 * Integració con servicios  externos 
 
- ## Bases de datos
+* Bases de datos
 
 **Datos academicos**
 
@@ -158,7 +159,7 @@ aplicación visible para el usuario:
 * Usuarios
 * Reseñas (post-MVP)
 
-## Servicos externos
+* Servicos externos
 
 **(simulados inicialmente)**
 
@@ -166,7 +167,7 @@ aplicación visible para el usuario:
 * Calendarios externos 
 * Plataformas académicas
 
- ## Nivel organizacional del producto
+* Nivel organizacional del producto
 
 university-centralized-app/
 │
@@ -198,7 +199,7 @@ university-centralized-app/
 
 └── research/
 
-## Cliente( Frontend Completo)
+* Cliente( Frontend Completo)
 
 app-client/
 │
@@ -232,7 +233,7 @@ app-client/
 * Visualización Progreso
 
 
-## Backend completo
+* Backend completo
 
 api-server/
 │
@@ -272,7 +273,7 @@ api-server/
 
 * Datos académicos externos
 
-## Base de dato completa
+* Base de dato completa
 
 database/
 │
@@ -300,7 +301,7 @@ database/
 * Reseña
 * Integración externa
 
-## Integraciones
+* Integraciones
 
 integrations/
 │
@@ -320,7 +321,7 @@ integrations/
 
 *Importante porque no podemos integrar sistemas, solo simularlos.
 
-## Analítica futura
+* Analítica futura
 
 analytics/
 │
@@ -337,7 +338,7 @@ analytics/
 
 * post MVP alineado con la evolución
 
-## Documentacion
+* Documentacion
 
 docs/
 │
@@ -363,7 +364,7 @@ docs/
 
 └── manual-usuario/
 
-## Diseño
+* Diseño
 
 design/
 │
@@ -381,7 +382,7 @@ design/
 └── design-system/
 
 
-## Infraestructura futura
+* Infraestructura futura
 
 infrastructure/
 │
@@ -399,7 +400,7 @@ infrastructure/
 └── monitoring/
 
 
-## Investigación
+* Investigación
 
 / análisis
 research/
