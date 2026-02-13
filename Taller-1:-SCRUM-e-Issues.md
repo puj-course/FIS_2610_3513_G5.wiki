@@ -42,6 +42,7 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 **Horario Semanal**
 * En el programa el usuario podrá observar las clases que tiene semanalmente de todas las asignaturas con el las horas y el lugar. 
 * Cuando el estudiante ingrese en el apartado de *Añadir asignatura*, se actualizará el calendario con la clase y el lugar. 
+* El sistema relacionará los datos que ingrese el usuario en el apartado de *Añadir asignaturas* para enlazarlo igualmente con el apartado de notificaciones, como se mencionó con anterioridad.
 > El sistema debe verificar que no existan cruces al momento de ingresar las horas de clase, en dado caso, el sistema emitirá una alerta al usuario. 
 
 
