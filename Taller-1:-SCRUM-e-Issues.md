@@ -59,6 +59,7 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 * Se seleccionan historias priorizadas del Product Backlog
 * Se define el sprint goal
 * El Sprint Planner descompone las historias priorizadas en tareas
+
 **Daily Scrum**
 * Duración máxima: 20 minutos
 * Cada miembro responde:
@@ -66,6 +67,7 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
   * ¿Qué haré hoy?
   * ¿Tengo algún impedimento?
 * Objetivo: Detectar bloqueos para ser resueltos rápidamente
+
 **Sprint Review**
 * Se realiza al final del sprint (domingo)
 * Se presenta el incremento desarrollado
