@@ -128,5 +128,13 @@ Una historia de usuario se considera terminada cuando:
 * No se cierra un issue si no cumple criterios de aceptación
 * Las decisiones se registran en el repositorio
 
-## Arquitectura global del sistema 
+## Arquitectura global del sistema
+
+**cliente (frontend)**
+aplicación visible para el usuario:
+*web app o móvil
+*dashboard académico
+*calendario unificado 
+*gestion de materias 
+*notificacciones  
 
