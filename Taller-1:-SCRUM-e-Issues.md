@@ -5,6 +5,7 @@ En este apartado se presentaran las evidencias de los issues realizados con los 
 Se establecieron los casos de uso o las historias de usuario a tener en cuenta que son: 
 
 **Poder añadir las materias para tener una visualización del semestre**
+* adasd
 
 **Calendario general en donde se vean todas las actividades y asignaciones** 
 
