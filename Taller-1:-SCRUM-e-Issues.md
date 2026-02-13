@@ -25,10 +25,14 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 **Poder añadir las materias para tener una visualización del semestre**
 * En esta funcionalidad el estudiante debe ingresar las materias que inscribió en el semestre
 * El estudiante debe ingresar las asignaturas de manera manual, el programa debe verificar que no existan duplicados de las materias. 
+* Las asignaturas que se ingresen se guardan en una base de datos por ID.
 > Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID. Por lo tanto el usuario debe ingresar: El nombre de la asignatura, el ID de la asignatura, los créditos y el horario.
 
 **Calendario general**
 * Tener un calendario en donde se puedan visualizar todas las actividades o tareas pendientes del estudiante, de todas las asignaturas.
+* El estudiante ingresa las actividades pendientes que necesitan un recordatorio, en donde se deben etiquetar por prioridad para que la función de notificaciones actúe acorde. 
+* Por materia el usuario puede asignar colores para que se pueda visualizar mejor de qué asignatura es cada evento. 
+* El usuario puede filtrar las actividades que tiene pendiente por materia. 
 
 
 
