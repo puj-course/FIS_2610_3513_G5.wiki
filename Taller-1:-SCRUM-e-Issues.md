@@ -129,12 +129,12 @@ Una historia de usuario se considera terminada cuando:
 * Las decisiones se registran en el repositorio
 
 ## Configuración del repositorio & estructura del proyecto
-* Arquitectura global del sistema
+*Arquitectura global del sistema*
 
-**cliente (frontend)**
+* **cliente (frontend)**
 
 aplicación visible para el usuario:
-* web app o móvil /l
+* web app o móvil 
 * dashboard académico
 * calendario unificado 
 * gestion de materias 
@@ -149,7 +149,7 @@ aplicación visible para el usuario:
 * Procesamiento  de eventos 
 * Integració con servicios  externos 
 
-* Bases de datos
+* *Bases de datos*
 
 **Datos academicos**
 
@@ -159,7 +159,7 @@ aplicación visible para el usuario:
 * Usuarios
 * Reseñas (post-MVP)
 
-* Servicos externos
+* *Servicos externos*
 
 **(simulados inicialmente)**
 
@@ -167,7 +167,7 @@ aplicación visible para el usuario:
 * Calendarios externos 
 * Plataformas académicas
 
-* Nivel organizacional del producto
+* *Nivel organizacional del producto*
 
 university-centralized-app/
 │
