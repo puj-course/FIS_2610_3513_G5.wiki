@@ -45,6 +45,122 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 * El sistema relacionará los datos que ingrese el usuario en el apartado de *Añadir asignaturas* para enlazarlo igualmente con el apartado de notificaciones, como se mencionó con anterioridad.
 > El sistema debe verificar que no existan cruces al momento de ingresar las horas de clase, en dado caso, el sistema emitirá una alerta al usuario. 
 
+# Marco SCRUM del proyecto
 
+## 1. Duración de los sprints
+
+### 1.1. Duración
+- 1 semana  
+
+### 1.2. Inicio
+- Lunes  
+
+### 1.3. Cierre
+- Domingo  
+
+### 1.4. Meta
+Cada sprint debe producir un incremento funcional del MVP.
+
+---
+
+## 2. Eventos SCRUM
+
+### 2.1. Sprint Planning
+- Se realiza al inicio de cada sprint.
+- Participa todo el equipo.
+- Se seleccionan historias priorizadas del Product Backlog.
+- Se define el Sprint Goal.
+- El Sprint Planner descompone las historias priorizadas en tareas.
+
+---
+
+### 2.2. Daily SCRUM
+- Duración máxima: 20 minutos.
+- Cada miembro responde:
+  - ¿Qué hice ayer?
+  - ¿Qué haré hoy?
+  - ¿Tengo algún impedimento?
+- Objetivo: Detectar bloqueos para ser resueltos rápidamente.
+
+---
+
+### 2.3. Sprint Review
+- Se realiza al final del sprint (domingo).
+- Se presenta el incremento desarrollado.
+- El Product Owner valida funcionalidades.
+- Objetivo: Obtener retroalimentación.
+
+---
+
+### 2.4. Sprint Retrospective
+- Se realiza después del Sprint Review.
+- Se analiza:
+  - Qué salió bien.
+  - Qué se puede mejorar.
+  - Acciones para el siguiente sprint.
+
+---
+
+## 3. Roles y responsabilidades
+
+### 3.1. SCRUM Master – Sarah Barrero
+- Asegura que el SCRUM se cumpla correctamente.
+- Elimina impedimentos.
+- Facilita reuniones.
+
+---
+
+### 3.2. Product Owner – Valeria Gómez
+- Define y prioriza el Product Backlog.
+- Acepta o rechaza incrementos.
+
+---
+
+### 3.3. Sprint Planner – Manuel Movilla
+- Descompone las historias de usuario en tareas.
+- Define criterios de aceptación.
+- Organiza el Sprint Backlog.
+- Asegura coherencia entre el backlog y las issues.
+
+---
+
+### 3.4. Configuration Manager – Matías Mendoza
+- Administra el repositorio.
+- Controla versiones y ramas.
+- Supervisa la integración del código.
+
+---
+
+### 3.5. Developer – Federico Mejía
+- Implementa funcionalidades.
+- Diseña arquitectura y pantallas.
+- Cumple tareas asignadas.
+
+---
+
+### 3.6. Quality Assurer – Valeria Gómez
+- Verifica criterios de aceptación.
+- Valida la calidad del incremento.
+- Reporta defectos.
+
+---
+
+## 4. Definition of Done (DoD)
+
+### 4.1. Una historia de usuario se considera terminada cuando:
+- Cumple todos los criterios de aceptación.
+- Está documentada.
+- Fue revisada por la QA.
+- Está integrada en la rama `main`.
+- No presenta errores críticos.
+
+---
+
+## 5. Reglas de trabajo
+
+- No se agregan historias de usuario ni tareas durante un sprint.
+- Todo trabajo debe estar reflejado en un issue.
+- No se cierra un issue si no cumple los criterios de aceptación.
+- Las decisiones se registran en el repositorio.
 
 
