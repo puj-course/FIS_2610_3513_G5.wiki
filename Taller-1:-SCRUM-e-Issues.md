@@ -20,7 +20,8 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 
 **Poder añadir las materias para tener una visualización del semestre**
 * En esta funcionalidad el estudiante debe ingresar las materias que inscribió en el semestre
-* El estudiante debe ingresar las asignaturas de manera manual, el programa debe verificar que no existan duplicados de las materias 
-> Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID
+* El estudiante debe ingresar las asignaturas de manera manual, el programa debe verificar que no existan duplicados de las materias. 
+> Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID. Por lo tanto el usuario debe ingresar: El nombre de la asignatura, el ID de la asignatura y los créditos de la asignatura.
+
 
 
