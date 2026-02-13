@@ -232,6 +232,81 @@ database/
 ├── backups/
 └── diagrams/
 
+**Entidades principales **
+* Usuario 
+* Materia 
+* Actividad académica 
+* Notificación
+* Reseña
+* Integración externa
+
+##Integraciones##
+
+integrations/
+│
+├── email-simulation/
+├── calendar-simulation/
+├── academic-platform-mock/
+└── api-connectors/
+*Importante porque no podemos integrar sistemas, solo simularlos.
+
+##Analitica futura##
+
+analytics/
+│
+├── academic-progress/
+├── engagement/
+└── recommendation-engine/
+
+*post MVP alineado con la evolución
+
+##Documentacion##
+
+docs/
+│
+├── requisitos/
+├── backlog/
+├── arquitectura/
+├── casos-uso/
+├── decisiones-tecnicas/
+├── sprint-reports/
+└── manual-usuario/
+
+##Diseño##
+
+design/
+│
+├── wireframes/
+├── prototypes/
+├── user-flows/
+└── design-system/
+
+##Infraestructura futura##
+
+infrastructure/
+│
+├── docker/
+├── ci-cd/
+├── deployment/
+└── monitoring/
+
+##Investigacion##
+
+/ análisis
+research/
+│
+├── benchmarks/
+├── competitor-analysis/
+└── feasibility-studies/
+
+
+
+
+
+
+
+ 
+
 
 
 
