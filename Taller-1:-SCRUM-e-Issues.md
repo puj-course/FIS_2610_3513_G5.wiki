@@ -201,11 +201,23 @@ university-centralized-app/
 app-client/
 │
 ├── dashboard/
+
+
 ├── calendario/
+
+
 ├── materias/
+
+
 ├── notificaciones/
+
+
 ├── perfil/
+
+
 ├── settings/
+
+
 └── ui-components/
 
 **Modulos**
@@ -221,21 +233,39 @@ app-client/
 api-server/
 │
 ├── auth/
+
+
 ├── academic-management/
+
+
 ├── calendar-service/
+
+
 ├── notification-service/
+
+
 ├── review-service/
+
+
 ├── integration-layer/
+
+
 └── api-gateway/
 
 **Especialmente importante**
 
 * Académica managment
+
 * Materias
+
 * Notas
+
 * Seguimiento académico
+
 * Integration láser
+
 * Simulación de correos 
+
 * Datos académicos externos
 
 ## Base de dato completa
@@ -243,9 +273,17 @@ api-server/
 database/
 │
 ├── schemas/
+
+
 ├── migrations/
+
+
 ├── seeds/
+
+
 ├── backups/
+
+
 └── diagrams/
 
 **Entidades principales **
@@ -261,9 +299,17 @@ database/
 integrations/
 │
 ├── email-simulation/
+
+
 ├── calendar-simulation/
+
+
 ├── academic-platform-mock/
+
+
 └── api-connectors/
+
+
 *Importante porque no podemos integrar sistemas, solo simularlos.
 
 ## Analítica futura
@@ -271,8 +317,13 @@ integrations/
 analytics/
 │
 ├── academic-progress/
+
+
 ├── engagement/
+
+
 └── recommendation-engine/
+
 
 * post MVP alineado con la evolución
 
@@ -281,11 +332,23 @@ analytics/
 docs/
 │
 ├── requisitos/
+
+
 ├── backlog/
+
+
 ├── arquitectura/
+
+
 ├── casos-uso/
+
+
 ├── decisiones-tecnicas/
+
+
 ├── sprint-reports/
+
+
 └── manual-usuario/
 
 ## Diseño
@@ -293,18 +356,32 @@ docs/
 design/
 │
 ├── wireframes/
+
+
 ├── prototypes/
+
+
 ├── user-flows/
+
+
 └── design-system/
+
 
 ## Infraestructura futura
 
 infrastructure/
 │
 ├── docker/
+
+
 ├── ci-cd/
+
+
 ├── deployment/
+
+
 └── monitoring/
+
 
 ## Investigación
 
@@ -312,7 +389,11 @@ infrastructure/
 research/
 │
 ├── benchmarks/
+
+
 ├── competitor-analysis/
+
+
 └── feasibility-studies/
 
 
