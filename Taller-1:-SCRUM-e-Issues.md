@@ -16,5 +16,11 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 * Como estudiante quiero recibir notificaciones personalizadas sobre mis actividades académicas para no olvidar entregas o eventos importantes.  
 * **Prioridad:** Media.
 
-<img width="1600" height="508" alt="image" src="https://github.com/user-attachments/assets/551a3a7b-1988-47fe-934d-16ad65e60542" />
+## Documentación funcional del MVP 
+
+**Poder añadir las materias para tener una visualización del semestre**
+* En esta funcionalidad el estudiante debe ingresar las materias que inscribió en el semestre
+* El estudiante debe ingresar las asignaturas de manera manual, el programa debe verificar que no existan duplicados de las materias 
+> Se debe tener un ID por materia para rectificar que no existan duplicados, tanto por nombre como por ID
+
 
