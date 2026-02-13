@@ -45,7 +45,7 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 * El sistema relacionará los datos que ingrese el usuario en el apartado de *Añadir asignaturas* para enlazarlo igualmente con el apartado de notificaciones, como se mencionó con anterioridad.
 > El sistema debe verificar que no existan cruces al momento de ingresar las horas de clase, en dado caso, el sistema emitirá una alerta al usuario. 
 
-## Marco SCRUM del proyecto - Issue #6
+## Marco SCRUM del proyecto - Issue #2
 ### Duración de los Sprints ###
 * Duración: 1 semana
 * Inicio: Lunes
