@@ -171,13 +171,29 @@ aplicación visible para el usuario:
 university-centralized-app/
 │
 ├── app-client/
+
+
 ├── api-server/
+
+
 ├── database/
+
+
 ├── integrations/
+
+
 ├── analytics/
+
+
 ├── docs/
+
+
 ├── design/
+
+
 ├── infrastructure/
+
+
 └── research/
 
 ## Cliente( Frontend Completo)
