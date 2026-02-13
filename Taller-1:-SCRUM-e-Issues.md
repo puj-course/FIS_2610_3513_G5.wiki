@@ -414,6 +414,8 @@ research/
 
 └── feasibility-studies/
 
+## **Mockup inicial de StudyHub**
+
 
 <img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/b3d6af04-aacd-4d17-85bb-97c9a996416a" />
 
