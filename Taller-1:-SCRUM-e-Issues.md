@@ -133,7 +133,7 @@ Una historia de usuario se considera terminada cuando:
 **cliente (frontend)**
 
 aplicación visible para el usuario:
-* web app o móvil
+* web app o móvil /l
 * dashboard académico
 * calendario unificado 
 * gestion de materias 
@@ -148,7 +148,71 @@ aplicación visible para el usuario:
 * Procesamiento  de eventos 
 * Integració con servicios  externos 
 
+**Bases de datos**
+
+**Datos academicos**
+
+* Materias
+* Actividades 
+* Notificaciones 
+* Usuarios
+* Reseñas (post-MVP)
+
+**Servicos externos**
+
+**(simulados inicialmente)**
+
+* Correos institucionales 
+* Calendarios externos 
+* Plataformas académicas
+
+**NIvel organizacional del producto**
+
+university-centralized-app/
+│
+├── app-client/
+├── api-server/
+├── database/
+├── integrations/
+├── analytics/
+├── docs/
+├── design/
+├── infrastructure/
+└── research/
+
+**Cliente( Frontend Completo)**
+
+app-client/
+│
+├── dashboard/
+├── calendario/
+├── materias/
+├── notificaciones/
+├── perfil/
+├── settings/
+└── ui-components/
+
+**Modulos**
+
+* Gestion académica
+* Calendario
+* ALertas
+* Visualización Progreso
 
 
 
-M
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
