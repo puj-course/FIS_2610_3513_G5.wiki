@@ -6,12 +6,12 @@ Se establecieron los casos de uso o las historias de usuario a tener en cuenta q
 
 **Poder añadir las materias para tener una visualización del semestre**
 * Como estudiante quiero registrar mis materias manualmente para visualizar mi semestre organizado.
-* **Prioridad**: Alta.
+* **Prioridad:** Alta.
 
 **Calendario general en donde se vean todas las actividades y asignaciones**
 * Como estudiante quiero visualizar todas mis actividades académicas en un calendario unificado para gestionar mejor mi tiempo.
-* **Prioridad**: Media.
+* **Prioridad:** Media.
 
 **Notificaciones para el usuario según su necesidad**
 * Como estudiante quiero recibir notificaciones personalizadas sobre mis actividades académicas para no olvidar entregas o eventos importantes.  
-* **Prioridad**: Media.
+* **Prioridad:** Media.
