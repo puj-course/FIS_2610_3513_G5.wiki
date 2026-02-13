@@ -258,7 +258,7 @@ analytics/
 ├── engagement/
 └── recommendation-engine/
 
-*post MVP alineado con la evolución
+* post MVP alineado con la evolución
 
 ## Documentacion
 
