@@ -2,22 +2,22 @@
 
 ***
 
-# Diagrama de Clases
+# 🗂️ Diagrama de Clases
 ![Diagrama de clases con los 3 paquetes](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G5/main/docs/diagramas/Diagrama%20de%20clases/Diagrama%20de%20Clases%20Completo.jpg)
 
 ***
 
-# Diagrama de Bases de Datos
+# 🗄️ Diagrama de Bases de Datos
 ![E-R BD](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G5/main/docs/diagramas/Diagrama%20E-R%20de%20Base%20de%20Datos.png)
 
 ***
 
-# Diagrama de Componentes
+# ⚙️ Diagrama de Componentes
 ![Componentes](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G5/main/docs/diagramas/Diagrama%20de%20Componentes.png)
 
 ***
 
-# Diagrama de Despliegue
+# 🚀 Diagrama de Despliegue
 ## Diagrama de Despliegue Pre-Deployment
 ![Despliegue](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G5/main/docs/diagramas/Diagrama%20de%20Despliegue%20Pre-Deployment.png)
 
