@@ -1,4 +1,4 @@
-# Historias de Usuario a las que se Aplicaron los Patrones
+# 👤 Historias de Usuario a las que se Aplicaron los Patrones
 ## HU-22: Gestión del horario académico del estudiante
 
 **Descripción**:  
@@ -41,7 +41,7 @@ Como estudiante, quiero recibir notificaciones inteligentes sobre mis tareas (pe
 
 ***
 
-# Patrones Creacionales
+# 🏗️ Patrones Creacionales
 
 ## Builder — UsuarioBuilder
 **Descripción:**
@@ -63,7 +63,7 @@ Se añadió para construir objetos horarioDTO de forma controlada y legible, asi
 **Implementación:**
 La clase HorarioBuilder en com.studyhub.service.builder encadena métodos como conAsignatura(), enDia(), conFranja(), etc., y finaliza con build() que retorna el horarioDTO.
 
-# Patrones Estructurales
+# 🧱 Patrones Estructurales
 
 ## Facade — AuthFacade
 
@@ -98,7 +98,7 @@ Se añadió para enriquecer la representación visual de una Tarea según su est
 **Implementación:**
 En com.studyhub.service.decorator. La interfaz TareaBase define el método mostrar(). TareaSimple envuelve una Tarea y retorna su título. TareaDecorator es la clase abstracta que contiene una referencia a TareaBase. TareaProximaDecorator añade el emoji "🟡" y TareaVencidaDecorator añade el emoji "🔴". Es orquestado por TareaNotificacionService en el método procesarTarea().
 
-# Patrones Comportamentales
+# 🧠 Patrones Comportamentales
 
 ## Observer — HorarioDataSubject
 
