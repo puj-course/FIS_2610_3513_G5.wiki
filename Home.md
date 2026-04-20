@@ -1,4 +1,4 @@
-# ¿Quiénes Somos?
+# 👥 ¿Quiénes Somos?
 ## 🕶️ Nombre de la startup 
 StudyHub
 
@@ -17,7 +17,9 @@ StudyHub es una plataforma web todo-en-uno para estudiantes universitarios que c
 | Sarah Barrero   | SCRUM Master                             |
 | Manuel Movilla  | Sprint Planner                           |
 
-# ¿Por qué lo hacemos?
+***
+
+# 💡 ¿Por qué lo hacemos?
 ## 😵‍💫 Problemas que resuelve StudyHub
 * **Fragmentación académica:** Los estudiantes usan múltiples herramientas inconexas (Google Calendar para horarios, Notion para tareas, Excel para notas) lo que genera pérdida de tiempo y contexto.
 * **Olvidos de tareas y fechas límite:** Sin un sistema centralizado de seguimiento, es fácil perder entregas importantes. StudyHub notifica antes de que una tarea venza.
@@ -42,8 +44,10 @@ El usuario principal es el **estudiante universitario** activo. En particular:
 | Rate My Professor| ❌                   | ❌                    | ❌               | ❌                        | ✅                   |
 | My Study Life    | ✅                   | ✅                    | ⚠️ Básico        | ❌                        | ❌                   |
 
-# Criterios de Evaluación del Proyecto
-## 👍 El proyecto se considerará exitoso si
+***
+
+# 📋 Criterios de Evaluación del Proyecto
+## ✅ El proyecto se considerará exitoso si
 
 * Permite gestionar materias y eventos académicos desde un único sistema.
 * Presenta información clara y organizada.
