@@ -46,6 +46,9 @@
 4. `TareaNotificacionService` programa una notificación basada en la fecha límite asignada.
 5. Cuando la fecha se aproxima, el sistema dispara la notificación al usuario.
 
+# 🪄 Automatización
+etc etc 
+
 # 🔏 Seguridad y autenticación
 
 **Encriptación de contraseñas:** Las contraseñas nunca se almacenan en texto plano. `UsuarioService` delega el hash en `BCryptEncryptionStrategy` a través de la interfaz `PasswordEncryptionStrategy`, lo que permite cambiar el algoritmo de encriptación en el futuro sin modificar el servicio.
