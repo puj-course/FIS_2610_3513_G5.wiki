@@ -1,4 +1,4 @@
-**Nota:** Se recomienda descargar las imagenes para mejor legibilidad.
+> Se recomienda descargar las imagenes para mejor legibilidad.
 
 ***
 
