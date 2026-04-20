@@ -1,10 +1,8 @@
-# Diagramas del Sistema
-
 **Nota:** Se recomienda descargar las imagenes para mejor legibilidad.
 
 ***
 
-## Diagrama de Clases
+# Diagrama de Clases
 Debido a la cantidad de entidades se hicieron 3 diagramas adicionales, uno de cada paquete, para profundizar con mayor facilidad en cada uno
 ### Diagrama Completo
 ![Diagrama de clases con los 3 paquetes](https://raw.githubusercontent.com/puj-course/FIS_2610_3513_G5/main/docs/diagramas/Diagrama%20de%20clases/Diagrama%20de%20Clases%20Completo.jpg)
