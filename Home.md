@@ -41,3 +41,11 @@ El usuario principal es el **estudiante universitario** activo. En particular:
 | Notion / Trello  | ⚠️ Manual            | ✅                    | ⚠️ Manual        | ❌                        | ❌                   |
 | Rate My Professor| ❌                   | ❌                    | ❌               | ❌                        | ✅                   |
 | My Study Life    | ✅                   | ✅                    | ⚠️ Básico        | ❌                        | ❌                   |
+
+# Criterios de Evaluación del Proyecto
+## 👍 El proyecto se considerará exitoso si
+
+* Permite gestionar materias y eventos académicos desde un único sistema.
+* Presenta información clara y organizada.
+* Cumple con los requisitos funcionales definidos.
+* Cuenta con documentación clara y actualizada.
