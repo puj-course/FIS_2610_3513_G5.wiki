@@ -1,8 +1,6 @@
-# Patrones de Diseño Implementados
+# Patrones Creacionales
 
-## Patrones Creacionales
-
-### UsuarioBuilder
+## UsuarioBuilder
 
 **Descripción:**
 Permite construir objetos complejos paso a paso, separando la construcción del objeto de su representación final.
@@ -13,7 +11,7 @@ Se añadió porque crear un Usuario requiere validar y asignar múltiples campos
 **Implementación:**
 La clase UsuarioBuilder en com.studyhub.model encadena métodos como nombre(), correo(), password(), etc., y al final build() valida que ningún campo esté vacío antes de crear el Usuario. Es usado por AuthFacade en el método registrar().
 
-### HorarioBuilder
+## HorarioBuilder
 **Descripción:**
 Construye, de igual manera, objetos de transferencia de datos paso a paso
 
@@ -23,9 +21,9 @@ Se añadió para construir objetos horarioDTO de forma controlada y legible, asi
 **Implementación:**
 La clase HorarioBuilder en com.studyhub.service.builder encadena métodos como conAsignatura(), enDia(), conFranja(), etc., y finaliza con build() que retorna el horarioDTO.
 
-## Patrones Estructurales
+# Patrones Estructurales
 
-### Facade — AuthFacade
+## Facade — AuthFacade
 
 **Descripción:**
 Proporciona una interfaz simplificada a un conjunto de interfaces más complejas dentro de un subsistema.
@@ -36,7 +34,7 @@ Se añadió para simplificar las operaciones de autenticación, ocultando la com
 **Implementación:**
 La clase AuthFacade en com.studyhub.service.facade recibe un RegistroRequest o LoginRequest y se encarga internamente de construir el usuario con UsuarioBuilder, delegarlo a UsuarioService y retornar un AuthResponse estandarizado.
 
-### Facade — horarioFacade
+## Facade — horarioFacade
 
 **Descripción:**
 Igual que el anterior, simplifica el acceso a un subsistema complejo.
@@ -47,7 +45,7 @@ Se añadió para unificar en un solo método la consulta del horario completo de
 **Implementación:**
 La clase horarioFacade en com.studyhub.service.facade recibe un userId, obtiene las asignaturas mediante AsignaturaService y las transforma a horarioDTO mediante HorarioRepository.
 
-### Decorator — TareaDecorator
+## Decorator — TareaDecorator
 
 **Descripción:**
 Añade responsabilidades adicionales a un objeto dinámicamente, envolviendo el objeto original sin modificar su clase.
@@ -58,9 +56,9 @@ Se añadió para enriquecer la representación visual de una Tarea según su est
 **Implementación:**
 En com.studyhub.service.decorator. La interfaz TareaBase define el método mostrar(). TareaSimple envuelve una Tarea y retorna su título. TareaDecorator es la clase abstracta que contiene una referencia a TareaBase. TareaProximaDecorator añade el emoji "🟡" y TareaVencidaDecorator añade el emoji "🔴". Es orquestado por TareaNotificacionService en el método procesarTarea().
 
-## Patrones Comportamentales
+# Patrones Comportamentales
 
-### Observer — HorarioDataSubject
+## Observer — HorarioDataSubject
 
 **Descripción:**
 Define una dependencia uno a muchos entre objetos, de modo que cuando un objeto cambia de estado, todos sus dependientes son notificados y actualizados automáticamente.
@@ -71,7 +69,7 @@ Se añadió para que cuando los datos del horario cambien o se carguen desde el 
 **Implementación:**
 En horarioObserver.js en el frontend. HorarioDataSubject actúa como el sujeto observable, manteniendo una lista de observadores en observers[] y exponiendo dos métodos: subscribe() para registrar observadores y notify() para notificarlos a todos cuando llegan datos nuevos. GridRenderer actúa como el observador concreto, con su método update() que recibe los datos y dibuja los bloques del horario. La suscripción se hace con HorarioDataSubject.subscribe(GridRenderer.update), lo que significa que cada vez que se llame notify() con datos nuevos, GridRenderer los procesará automáticamente.
 
-### Strategy — EstadoStrategy
+## Strategy — EstadoStrategy
 
 **Descripción:**
 Define una familia de algoritmos intercambiables encapsulados en clases separadas, permitiendo variar el algoritmo usado en tiempo de ejecución.
@@ -82,7 +80,7 @@ Se añadió para determinar el estado de una tarea (vencida, próxima o pendient
 **Implementación:**
 En com.studyhub.service.strategy. La interfaz EstadoStrategy define aplica() y getEstado(). Las tres implementaciones son EstadoVencidaStrategy, EstadoProximaStrategy y EstadoPendienteStrategy. EstadoTareaService tiene una lista de estrategias y las recorre hasta encontrar la que aplica para una tarea dada.
 
-### Strategy — PasswordEncryptionStrategy
+## Strategy — PasswordEncryptionStrategy
 
 **Descripción:**
 Igual que el anterior, encapsula un algoritmo de encriptación intercambiable.
