@@ -4,7 +4,7 @@
 
 | Capa | Tecnología |
 |------|------------|
-| Frontend | JavaScript |
+| Frontend | HTML / CSS / JavaScript |
 | Backend | Java / Spring Boot |
 | Base de datos | H2 (Local) |
 | Control de versiones | Git / GitHub |
